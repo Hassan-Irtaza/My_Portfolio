@@ -118,7 +118,7 @@ em {
 }
 .brand-sub {
   display: block;
-  font-size: 10px;
+  font-size: 12px;
   color: var(--muted);
   font-weight: 400;
   margin-top: 4px;
@@ -144,7 +144,7 @@ em {
   gap: 23px;
   align-items: center;
 }
-.menu-button {
+.header .menu-button {
   display: none;
 }
 .hero {
@@ -179,7 +179,7 @@ em {
   display: flex;
   align-items: center;
   gap: 10px;
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 1.9px;
   color: #d2d4c8;
 }
@@ -254,7 +254,7 @@ h1 em {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  font-size: 9px;
+  font-size: 12px;
   letter-spacing: 1.5px;
   color: #969b8c;
 }
@@ -299,12 +299,12 @@ h1 em {
   justify-content: space-between;
 }
 .section-label {
-  font-size: 9px;
+  font-size: 12px;
   letter-spacing: 1.6px;
   color: #a2a798;
 }
 .small-note {
-  font-size: 11px;
+  font-size: 12px;
   color: #797f71;
 }
 .section-heading {
@@ -354,7 +354,7 @@ h2 em {
   position: absolute;
   top: 24px;
   left: 25px;
-  font-size: 8px;
+  font-size: 12px;
   letter-spacing: 1.5px;
   color: #acb59c;
   z-index: 2;
@@ -383,7 +383,7 @@ h2 em {
 .project-meta {
   display: flex;
   justify-content: space-between;
-  font-size: 8px;
+  font-size: 12px;
   letter-spacing: 1.3px;
   color: #858b7b;
   margin-bottom: 15px;
@@ -406,7 +406,7 @@ h2 em {
   flex-wrap: wrap;
 }
 .tags span {
-  font-size: 9px;
+  font-size: 12px;
   border: 1px solid #ffffff19;
   color: #b0b5a6;
   padding: 6px 9px;
@@ -765,8 +765,8 @@ h2 em {
   color: #b5c19f;
 }
 .service-top span {
-  font-size: 9px;
-  color: #626958;
+  font-size: 12px;
+  color: #7f8872;
 }
 .service h3 {
   font-size: 20px;
@@ -781,7 +781,7 @@ h2 em {
   max-width: 290px;
 }
 .service-tags {
-  font-size: 8px;
+  font-size: 12px;
   color: #858c78;
   margin-top: 27px;
   line-height: 1.6;
@@ -799,19 +799,19 @@ h2 em {
   gap: 22px;
 }
 .process > div > span {
-  font-size: 10px;
+  font-size: 12px;
   color: #acb2a1;
   display: flex;
   align-items: center;
   gap: 15px;
 }
 .process b {
-  font-size: 8px;
-  color: #66735a;
+  font-size: 12px;
+  color: #7f8872;
   font-weight: 400;
 }
 .process svg {
-  color: #515a46;
+  color: #6d7560;
 }
 .about-grid {
   display: grid;
@@ -830,7 +830,7 @@ h2 em {
   font-size: clamp(36px, 3.6vw, 54px);
 }
 .location {
-  font-size: 10px;
+  font-size: 12px;
   color: #929b84;
   display: flex;
   gap: 10px;
@@ -867,7 +867,7 @@ h2 em {
   margin-top: 12px;
 }
 .education p {
-  font-size: 10px;
+  font-size: 12px;
   color: var(--muted);
   margin-top: 6px;
 }
@@ -884,12 +884,12 @@ h2 em {
   letter-spacing: -1px;
 }
 .gpa strong > span {
-  font-size: 11px;
+  font-size: 12px;
   color: var(--muted);
   letter-spacing: 0;
 }
 .gpa > span {
-  font-size: 8px;
+  font-size: 12px;
   color: #a0a791;
 }
 .certifications {
@@ -917,12 +917,12 @@ h2 em {
 }
 .certifications li {
   padding: 10px 0;
-  font-size: 11px;
+  font-size: 12px;
 }
 .certifications small {
   display: block;
   color: var(--muted);
-  font-size: 9px;
+  font-size: 12px;
   margin-top: 4px;
 }
 .contact {
@@ -946,7 +946,7 @@ h2 em {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 8px;
+  font-size: 12px;
   letter-spacing: 1px;
   color: #9da98a;
 }
@@ -994,7 +994,7 @@ h2 em {
   align-items: center;
 }
 .contact-links a {
-  font-size: 11px;
+  font-size: 12px;
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -1004,7 +1004,7 @@ h2 em {
   color: var(--accent);
 }
 .copy-email {
-  font-size: 9px;
+  font-size: 12px;
   color: #858f78;
   display: flex;
   gap: 6px;
@@ -1024,8 +1024,8 @@ footer {
   justify-content: space-between;
   gap: 20px;
   border-top: 1px solid var(--line);
-  color: #757d6a;
-  font-size: 9px;
+  color: #7f8872;
+  font-size: 12px;
 }
 .footer-name {
   font-size: 13px;
@@ -1043,7 +1043,7 @@ footer > a:last-child {
   display: flex;
   gap: 10px;
   align-items: center;
-  font-size: 8px;
+  font-size: 12px;
   letter-spacing: 1px;
 }
 .icon-button {
@@ -1084,7 +1084,7 @@ footer > a:last-child {
 }
 .dialog-scope {
   color: var(--muted);
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1.7;
   margin: 16px 0;
 }
@@ -1233,7 +1233,7 @@ footer > a:last-child {
     min-height: 25px;
   }
   .capability-strip {
-    font-size: 10px;
+    font-size: 12px;
     gap: 10px;
   }
 }
@@ -1250,9 +1250,9 @@ footer > a:last-child {
     width: 34px;
   }
   .brand-sub {
-    font-size: 9px;
+    font-size: 12px;
   }
-  .menu-button {
+  .header .menu-button {
     display: grid;
   }
   .navigation {
@@ -1287,7 +1287,7 @@ footer > a:last-child {
     margin-top: 0;
   }
   .eyebrow {
-    font-size: 7px;
+    font-size: 12px;
     letter-spacing: 1.2px;
     gap: 7px;
   }
@@ -1312,14 +1312,14 @@ footer > a:last-child {
   .button {
     padding: 15px 17px;
     gap: 27px;
-    font-size: 11px;
+    font-size: 12px;
   }
   .text-link {
-    font-size: 10px;
+    font-size: 12px;
     gap: 6px;
   }
   .hero-bottom {
-    font-size: 7px;
+    font-size: 12px;
     letter-spacing: 0.7px;
     bottom: 25px;
   }
@@ -1340,7 +1340,7 @@ footer > a:last-child {
     padding-top: 22px;
     padding-bottom: 22px;
     row-gap: 16px;
-    font-size: 9px;
+    font-size: 12px;
   }
   .capability-strip i {
     display: none;
@@ -1354,11 +1354,11 @@ footer > a:last-child {
     padding: 65px 6%;
   }
   .section-label {
-    font-size: 8px;
+    font-size: 12px;
     letter-spacing: 1.1px;
   }
   .small-note {
-    font-size: 9px;
+    font-size: 12px;
   }
   .section-heading {
     display: block;
@@ -1428,7 +1428,7 @@ footer > a:last-child {
     font-size: 12px;
   }
   .project-meta {
-    font-size: 7px;
+    font-size: 12px;
   }
   .case-link {
     margin-top: 22px;
@@ -1467,7 +1467,7 @@ footer > a:last-child {
     gap: 20px;
   }
   .process > div > span {
-    font-size: 9px;
+    font-size: 12px;
     gap: 8px;
   }
   .process > div > span > svg {
@@ -1487,7 +1487,7 @@ footer > a:last-child {
   }
   .location {
     margin-top: 22px;
-    font-size: 9px;
+    font-size: 12px;
   }
   .about-lead {
     font-size: 18px;
@@ -1508,7 +1508,7 @@ footer > a:last-child {
     gap: 20px;
   }
   .contact-bottom > p {
-    font-size: 11px;
+    font-size: 12px;
   }
   .contact-email {
     font-size: 26px;
@@ -1525,7 +1525,7 @@ footer > a:last-child {
     flex-wrap: wrap;
   }
   .contact-links > a {
-    font-size: 10px;
+    font-size: 12px;
     gap: 7px;
   }
   .copy-email span {
@@ -1551,10 +1551,10 @@ footer > a:last-child {
     font-size: 12px;
   }
   footer > span {
-    font-size: 8px;
+    font-size: 12px;
   }
   footer > a:last-child {
-    font-size: 7px;
+    font-size: 12px;
     display: none;
   }
   .dialog-inner {
