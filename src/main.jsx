@@ -175,7 +175,7 @@ function App() {
             </div>
             <h1 id="hero-title">
               Intelligence,
-              <br />
+              {" "}<br />
               put to <em>work.</em>
             </h1>
             <p>
@@ -219,7 +219,7 @@ function App() {
           <div className="section-heading">
             <h2>
               Built to solve.
-              <br />
+              {" "}<br />
               <em>Designed to matter.</em>
             </h2>
             <p>
@@ -270,7 +270,7 @@ function App() {
           <div className="section-heading">
             <h2>
               From complexity
-              <br />
+              {" "}<br />
               to <em>clarity.</em>
             </h2>
             <p>
@@ -393,7 +393,7 @@ function App() {
                 <br></br>
                 <br></br>
                 Curious by nature.
-                <br />
+                {" "}<br />
                 <em>Engineer by choice.</em>
               </h2>
               <div className="location">
@@ -466,13 +466,13 @@ function App() {
           </div>
           <h2>
             Have a problem
-            <br />
+            {" "}<br />
             worth <em>solving?</em>
           </h2>
           <div className="contact-bottom">
             <p>
               Let’s turn your next idea into
-              <br />
+              {" "}<br />
               something that works.
             </p>
             <a className="contact-email" href={`mailto:${EMAIL}`}>
@@ -578,7 +578,7 @@ function ArrowDownRight() {
 }
 function FitnessVisual() {
   return (
-    <div className="fitness-mock">
+    <div className="fitness-mock" aria-hidden="true">
       <div className="mock-orbit orbit-one" />
       <div className="mock-orbit orbit-two" />
       <div className="fitness-title">
@@ -659,7 +659,7 @@ function FitnessVisual() {
 }
 function SchedulerVisual() {
   return (
-    <div className="scheduler-mock">
+    <div className="scheduler-mock" aria-hidden="true">
       <div className="scheduler-bg-ring" />
       <div className="task-chip">
         <div>
