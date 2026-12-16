@@ -30,4 +30,4 @@ Uses the component requested at https://framer.com/m/Rays-Prod-o7ad.js, resolved
 
 ## Privacy
 
-No analytics, trackers, or contact form storage. The copy button uses the clipboard and falls back to opening an email client. Fonts load from Google Fonts, with system fallbacks. All JavaScript, including the Rays component and Three.js, is bundled locally.
+Cloudflare Web Analytics measures visits without cookies or personal data. There are no other trackers and no contact form storage. The copy button uses the clipboard and falls back to opening an email client. Fonts load from Google Fonts, with system fallbacks. All JavaScript, including the Rays component and Three.js, is bundled locally.
